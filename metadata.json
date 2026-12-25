@@ -1,0 +1,6 @@
+{
+  "name": "Kinship — Family Tree Studio",
+  "description": "An interactive TypeScript and React Flow family tree explorer powered by family.json, featuring member detail inspection, shortest-path BFS relationship traversal, JSON schema validation, and complete setup documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
